@@ -3,3 +3,10 @@
 2026/06/04 20:22:31 [sessions] ERROR! securecookie: the value is not valid
 2026/06/04 20:22:32 [sessions] ERROR! securecookie: the value is not valid
 2026/06/04 20:22:33 [sessions] ERROR! securecookie: the value is not valid
+[ERR] 2026/06/04 - 20:25:01 | 202606041225012648248000qpgUuxSiF2TpiUS | user 1 | No available channel for model deepseek-v3.2 under group default (distributor) 
+[ERR] 2026/06/04 - 20:25:01 | 202606041225017048024000qpgUuxSO3by0h3l | user 1 | No available channel for model deepseek-v3.2 under group default (distributor) 
+[ERR] 2026/06/04 - 20:25:02 | 202606041225026352806000qpgUuxS03GNi3E3 | user 1 | No available channel for model deepseek-v3.2 under group default (distributor) 
+[ERR] 2026/06/04 - 20:25:31 | 202606041225311417540000qpgUuxSW333sjbG | channel error (channel #1, status code: 400): The request was rejected because it was considered high risk 
+[ERR] 2026/06/04 - 20:25:31 | 202606041225311417540000qpgUuxSW333sjbG | relay error: The request was rejected because it was considered high risk 
+[ERR] 2026/06/04 - 20:28:19 | 202606041228195014961000qpgUuxSvOfg8ua5 | user 0 | Invalid token 
+[ERR] 2026/06/04 - 20:28:20 | 202606041228201459590000qpgUuxSd7VSSmcB | user 0 | Invalid token 
