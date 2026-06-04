@@ -157,6 +157,9 @@ func RelayTaskSubmit(c *gin.Context, info *relaycommon.RelayInfo) (*TaskSubmitRe
 	if taskErr := adaptor.ValidateRequestAndSetAction(c, info); taskErr != nil {
 		return nil, taskErr
 	}
+	if taskRequest, exists := c.Get("task_request"); exists {
+		info.RequestLogContent = relaycommon.ExtractAnyUserInputLogContent(taskRequest)
+	}
 
 	// 2. 确定模型名称
 	modelName := info.OriginModelName

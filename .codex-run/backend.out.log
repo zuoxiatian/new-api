@@ -1,0 +1,44 @@
+[SYS] 2026/06/04 - 20:22:10 | initializing token encoders 
+[SYS] 2026/06/04 - 20:22:10 | token encoders initialized 
+[SYS] 2026/06/04 - 20:22:10 | SQL_DSN not set, using SQLite as database 
+[SYS] 2026/06/04 - 20:22:10 | database migration started 
+[SYS] 2026/06/04 - 20:22:10 | system is already initialized at: 2026-06-04 20:07:25 +0800 CST 
+[SYS] 2026/06/04 - 20:22:10 | REDIS_CONN_STRING not set, Redis is not enabled 
+[SYS] 2026/06/04 - 20:22:10 | i18n initialized with languages: zh-CN, zh-TW, en 
+[SYS] 2026/06/04 - 20:22:10 | Loaded 0 custom OAuth providers 
+[SYS] 2026/06/04 - 20:22:10 | New API v0.0.0 started 
+[SYS] 2026/06/04 - 20:22:10 | 正在更新数据看板数据... 
+[INFO] 2026/06/04 - 20:22:10 | SYSTEM | codex credential auto-refresh task started: tick=10m0s threshold=24h0m0s 
+[INFO] 2026/06/04 - 20:22:10 | SYSTEM | subscription quota reset task started: tick=1m0s 
+[SYS] 2026/06/04 - 20:22:10 | upstream model update task started: interval=30m0s 
+[SYS] 2026/06/04 - 20:22:10 | 保存数据看板数据成功，共保存0条数据 
+
+  [32mNew API v0.0.0[0m  ready in 244 ms
+
+  ➜  [1mLocal:[0m   http://localhost:3000/
+  ➜  [1mNetwork:[0m http://172.18.0.1:3000/
+  ➜  [1mNetwork:[0m http://172.16.0.222:3000/
+  ➜  [1mNetwork:[0m http://192.168.66.172:3000/
+
+[SYS] 2026/06/04 - 20:22:25 | 任务进度轮询开始 
+[SYS] 2026/06/04 - 20:22:25 | 任务进度轮询完成 
+[GIN] 2026/06/04 - 20:22:31 | web | 202606041222317894461000qpgUuxSVFh279JI | 200 |         528µs |       127.0.0.1 |     GET /console/playground
+[GIN] 2026/06/04 - 20:22:31 | api | 202606041222319570042000qpgUuxS0omtxU7c | 200 |       504.3µs |       127.0.0.1 |     GET /api/status
+[GIN] 2026/06/04 - 20:22:31 | api | 202606041222319570042000qpgUuxSaqx8VWaE | 401 |      1.0297ms |       127.0.0.1 |     GET /api/user/self
+[GIN] 2026/06/04 - 20:22:31 | api | 202606041222319796308000qpgUuxSW2wbTFET | 401 |         504µs |       127.0.0.1 |     GET /api/user/models
+[GIN] 2026/06/04 - 20:22:31 | api | 202606041222319796308000qpgUuxSflMY3klL | 401 |         504µs |       127.0.0.1 |     GET /api/user/self/groups
+[GIN] 2026/06/04 - 20:22:31 | web | 202606041222319956477000qpgUuxS2nJrp8vz | 200 |       504.4µs |       127.0.0.1 |     GET /login?expired=true
+[GIN] 2026/06/04 - 20:22:32 | api | 2026060412223291092000qpgUuxSyEHFVh7l | 401 |       505.1µs |       127.0.0.1 |     GET /api/user/self
+[GIN] 2026/06/04 - 20:22:32 | web | 2026060412223296143000qpgUuxSeNm9mPPX | 200 |       524.2µs |       127.0.0.1 |     GET /login?expired=true
+[GIN] 2026/06/04 - 20:22:32 | api | 20260604122232702681000qpgUuxSdrTK4tY7 | 200 |       506.4µs |       127.0.0.1 |     GET /api/status
+
+2026/06/04 20:22:33 [31;1mC:/Users/LZ-DSJ-01/Desktop/work/git_work/new_api/new-api/model/twofa.go:45 [35;1mrecord not found
+[0m[33m[0.000ms] [34;1m[rows:0][0m SELECT * FROM `two_fas` WHERE user_id = 1 AND `two_fas`.`deleted_at` IS NULL ORDER BY `two_fas`.`id` LIMIT 1
+[GIN] 2026/06/04 - 20:22:33 | api | 202606041222336998087000qpgUuxSzk17YEH1 | 200 |     48.3548ms |       127.0.0.1 |    POST /api/user/login?turnstile=
+[GIN] 2026/06/04 - 20:22:33 | api | 202606041222337613227000qpgUuxSV430ktH1 | 200 |      1.2615ms |       127.0.0.1 |     GET /api/user/self
+[GIN] 2026/06/04 - 20:22:34 | api | 20260604122234738131000qpgUuxS2XpuvvOo | 200 |       505.5µs |       127.0.0.1 |     GET /api/user/self
+[GIN] 2026/06/04 - 20:22:34 | api | 20260604122234748375000qpgUuxSYzg4tnCp | 200 |       517.8µs |       127.0.0.1 |     GET /api/data/?username=&start_timestamp=1780489353&end_timestamp=1780579353&default_time=hour
+[GIN] 2026/06/04 - 20:22:34 | api | 202606041222341193624000qpgUuxS2hJWGgG6 | 200 |         505µs |       127.0.0.1 |     GET /api/data/users?start_timestamp=1780489353&end_timestamp=1780579353
+[GIN] 2026/06/04 - 20:22:34 | api | 202606041222341554853000qpgUuxSqZmvl2ry | 200 |            0s |       127.0.0.1 |     GET /api/uptime/status
+[GIN] 2026/06/04 - 20:22:36 | api | 20260604122236367006000qpgUuxS24HUBrpN | 200 |       616.9µs |       127.0.0.1 |     GET /api/user/self/groups
+[GIN] 2026/06/04 - 20:22:36 | api | 20260604122236367006000qpgUuxSmwI4Gn31 | 200 |      1.1403ms |       127.0.0.1 |     GET /api/user/models

@@ -238,7 +238,7 @@ func RelaySwapFace(c *gin.Context, info *relaycommon.RelayInfo) *dto.MidjourneyR
 				ModelName: modelName,
 				TokenName: tokenName,
 				Quota:     priceData.Quota,
-				Content:   logContent,
+				Content:   relaycommon.ConsumeLogContent(info, logContent),
 				TokenId:   info.TokenId,
 				Group:     info.UsingGroup,
 				Other:     other,
@@ -387,6 +387,10 @@ func RelayMidjourneySubmit(c *gin.Context, relayInfo *relaycommon.RelayInfo) *dt
 	err := common.UnmarshalBodyReusable(c, &midjRequest)
 	if err != nil {
 		return service.MidjourneyErrorWrapper(constant.MjRequestError, "bind_request_body_failed")
+	}
+	relayInfo.RequestLogContent = strings.TrimSpace(midjRequest.Prompt)
+	if relayInfo.RequestLogContent == "" {
+		relayInfo.RequestLogContent = strings.TrimSpace(midjRequest.Content)
 	}
 
 	relayInfo.InitChannelMeta(c)
@@ -544,7 +548,7 @@ func RelayMidjourneySubmit(c *gin.Context, relayInfo *relaycommon.RelayInfo) *dt
 				ModelName: modelName,
 				TokenName: tokenName,
 				Quota:     priceData.Quota,
-				Content:   logContent,
+				Content:   relaycommon.ConsumeLogContent(relayInfo, logContent),
 				TokenId:   relayInfo.TokenId,
 				Group:     relayInfo.UsingGroup,
 				Other:     other,

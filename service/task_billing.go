@@ -55,7 +55,7 @@ func LogTaskConsumption(c *gin.Context, info *relaycommon.RelayInfo) {
 		ModelName: info.OriginModelName,
 		TokenName: tokenName,
 		Quota:     info.PriceData.Quota,
-		Content:   logContent,
+		Content:   relaycommon.ConsumeLogContent(info, logContent),
 		TokenId:   info.TokenId,
 		Group:     info.UsingGroup,
 		Other:     other,
